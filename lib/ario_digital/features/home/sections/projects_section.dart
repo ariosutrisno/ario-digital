@@ -1,4 +1,5 @@
-import 'package:flutter/material.dart';
+import 'package:material_ui/material_ui.dart';
+
 import '../../../core/site_data.dart';
 import '../../../core/site_theme.dart';
 import '../../../core/site_widgets.dart';
@@ -16,8 +17,7 @@ class ProjectsSection extends StatelessWidget {
         const SectionHeading(
           kicker: 'Catatan visual / 01—03',
           title: 'Seperti apa usahamu\nbisa terlihat?',
-          description:
-              'Tiga studi konsep untuk membayangkan hasilnya. Bukan klaim project pelanggan.',
+          description: 'Tiga studi konsep untuk membayangkan hasilnya. Bukan klaim project pelanggan.',
         ),
         const SizedBox(height: 36),
         for (var i = 0; i < projects.length; i++)

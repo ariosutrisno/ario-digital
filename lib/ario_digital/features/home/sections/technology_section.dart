@@ -1,4 +1,5 @@
-import 'package:flutter/material.dart';
+import 'package:material_ui/material_ui.dart';
+
 import '../../../core/site_theme.dart';
 import '../../../core/site_widgets.dart';
 
@@ -32,8 +33,7 @@ class TechnologySection extends StatelessWidget {
         const SectionHeading(
           kicker: 'TECH STACK',
           title: 'Teknologi dipilih sesuai masalah.',
-          description:
-              'Tools yang tepat membantu produk lebih mudah dipakai, dikembangkan, dan dirawat.',
+          description: 'Tools yang tepat membantu produk lebih mudah dipakai, dikembangkan, dan dirawat.',
         ),
         const SizedBox(height: 36),
         LayoutBuilder(

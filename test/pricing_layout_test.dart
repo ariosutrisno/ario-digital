@@ -1,4 +1,4 @@
-import 'package:flutter/material.dart';
+import 'package:material_ui/material_ui.dart';
 import 'package:flutter_test/flutter_test.dart';
 import 'package:portofolio/ario_digital/core/site_theme.dart';
 import 'package:portofolio/ario_digital/features/home/sections/pricing_section.dart';
@@ -19,9 +19,8 @@ void main() {
           MaterialApp(
             theme: SiteTheme.light,
             builder: (context, child) => MediaQuery(
-              data: MediaQuery.of(
-                context,
-              ).copyWith(textScaler: TextScaler.linear(scale)),
+              data: MediaQuery.of(context)
+                  .copyWith(textScaler: TextScaler.linear(scale)),
               child: child!,
             ),
             home: Scaffold(

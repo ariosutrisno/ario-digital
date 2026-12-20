@@ -1,4 +1,5 @@
-import 'package:flutter/material.dart';
+import 'package:material_ui/material_ui.dart';
+
 import '../../../core/app_links.dart';
 import '../../../core/site_theme.dart';
 import '../../../core/site_widgets.dart';
@@ -13,6 +14,8 @@ class _ContactSectionState extends State<ContactSection> {
   final _formKey = GlobalKey<FormState>();
   String? _projectType;
   String? _budget;
+
+  // Pilihan untuk formulir konsultasi.
   static const projectTypes = [
     'Landing Page',
     'Company Profile',
@@ -41,8 +44,7 @@ class _ContactSectionState extends State<ContactSection> {
         const SectionHeading(
           kicker: 'MULAI PROJECT',
           title: 'Ada ide yang ingin diwujudkan?',
-          description:
-              'Ceritakan apa yang ingin kamu bangun, perbaiki, atau sederhanakan. Kita cari solusi yang paling masuk akal untuk bisnismu.',
+          description: 'Ceritakan apa yang ingin kamu bangun, perbaiki, atau sederhanakan. Kita cari solusi yang paling masuk akal untuk bisnismu.',
         ),
         const SizedBox(height: 34),
         LayoutBuilder(

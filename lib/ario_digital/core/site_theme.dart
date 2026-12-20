@@ -1,7 +1,7 @@
-import 'package:flutter/material.dart';
+import 'package:material_ui/material_ui.dart';
 
 abstract final class SiteColors {
-  // Low-saturation surfaces; restrained blue is reserved for interactive accents.
+  // Warna biru menandai elemen interaktif.
   static const brandBlue = Color(0xFF4C6178);
   static const skyBlue = Color(0xFF7D8894);
   static const cyan = Color(0xFF8A9698);

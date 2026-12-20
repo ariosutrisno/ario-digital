@@ -1,4 +1,5 @@
-import 'package:flutter/material.dart';
+import 'package:material_ui/material_ui.dart';
+
 import '../../../core/site_theme.dart';
 import '../../../core/site_widgets.dart';
 
@@ -85,9 +86,8 @@ class SiteFooter extends StatelessWidget {
           const SizedBox(width: 8),
           Text(
             'ARIO',
-            style: Theme.of(
-              context,
-            ).textTheme.titleLarge?.copyWith(letterSpacing: 2, fontSize: 17),
+            style: Theme.of(context).textTheme.titleLarge
+                ?.copyWith(letterSpacing: 2, fontSize: 17),
           ),
           const SizedBox(width: 5),
           const Text(

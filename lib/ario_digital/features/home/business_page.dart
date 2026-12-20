@@ -1,4 +1,4 @@
-import 'package:flutter/material.dart';
+import 'package:material_ui/material_ui.dart';
 import 'package:flutter/services.dart';
 
 import '../../core/app_links.dart';
@@ -14,6 +14,7 @@ class BusinessPage extends StatefulWidget {
 }
 
 class _BusinessPageState extends State<BusinessPage> {
+  // Setiap menu mengarah ke posisi bagian yang sesuai.
   final _sectionKeys = {
     for (final id in [
       'home',

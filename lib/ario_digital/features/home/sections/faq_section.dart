@@ -1,4 +1,5 @@
-import 'package:flutter/material.dart';
+import 'package:material_ui/material_ui.dart';
+
 import '../../../core/site_data.dart';
 import '../../../core/site_theme.dart';
 import '../../../core/site_widgets.dart';
@@ -14,8 +15,7 @@ class FaqSection extends StatelessWidget {
         const SectionHeading(
           kicker: 'FAQ',
           title: 'Pertanyaan yang sering muncul.',
-          description:
-              'Belum yakin mulai dari mana? Berikut beberapa jawaban yang mungkin membantu.',
+          description: 'Belum yakin mulai dari mana? Berikut beberapa jawaban yang mungkin membantu.',
         ),
         const SizedBox(height: 30),
         ...faqs.map(

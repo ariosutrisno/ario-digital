@@ -1,4 +1,5 @@
-import 'package:flutter/material.dart';
+import 'package:material_ui/material_ui.dart';
+
 import '../../../core/site_theme.dart';
 import '../../../core/site_widgets.dart';
 
@@ -53,8 +54,7 @@ class PricingSection extends StatelessWidget {
         const SectionHeading(
           kicker: 'PAKET PROJECT',
           title: 'Mulai dari kebutuhanmu.',
-          description:
-              'Setiap bisnis punya kebutuhan berbeda. Harga final ditentukan setelah lingkup dan prioritas project dibahas bersama.',
+          description: 'Setiap bisnis punya kebutuhan berbeda. Harga final ditentukan setelah lingkup dan prioritas project dibahas bersama.',
         ),
         const SizedBox(height: 40),
         LayoutBuilder(

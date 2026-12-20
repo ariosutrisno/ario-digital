@@ -1,4 +1,5 @@
-import 'package:flutter/material.dart';
+import 'package:material_ui/material_ui.dart';
+
 import '../../../core/site_theme.dart';
 import '../../../core/site_widgets.dart';
 
@@ -13,8 +14,7 @@ class ApproachSection extends StatelessWidget {
         const statement = SectionHeading(
           kicker: 'Kenalan sebentar',
           title: 'Kamu cerita.\nSaya bantu merancang.',
-          description:
-              'ARIO DIGITAL dikerjakan oleh Ario Sutrisno. Dari obrolan pertama sampai hasil akhirnya, kamu berkomunikasi langsung dengan orang yang mengerjakan project-mu.',
+          description: 'ARIO DIGITAL dikerjakan oleh Ario Sutrisno. Dari obrolan pertama sampai hasil akhirnya, kamu berkomunikasi langsung dengan orang yang mengerjakan project-mu.',
         );
         final principles = Column(
           crossAxisAlignment: CrossAxisAlignment.start,

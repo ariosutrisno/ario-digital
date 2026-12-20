@@ -1,4 +1,5 @@
-import 'package:flutter/material.dart';
+import 'package:material_ui/material_ui.dart';
+
 import '../../../core/site_data.dart';
 import '../../../core/site_theme.dart';
 import '../../../core/site_widgets.dart';
@@ -15,8 +16,7 @@ class ServicesSection extends StatelessWidget {
         const SectionHeading(
           kicker: 'Yang bisa saya bantu',
           title: 'Kebutuhan berbeda.\nPendekatan yang tepat.',
-          description:
-              'Pilih layanan untuk melihat detailnya. Belum tahu yang dibutuhkan? Kita bisa mulai dari diskusi.',
+          description: 'Pilih layanan untuk melihat detailnya. Belum tahu yang dibutuhkan? Kita bisa mulai dari diskusi.',
         ),
         const SizedBox(height: 36),
         for (final service in services)
@@ -25,9 +25,8 @@ class ServicesSection extends StatelessWidget {
               border: Border(bottom: BorderSide(color: SiteColors.line)),
             ),
             child: Theme(
-              data: Theme.of(
-                context,
-              ).copyWith(dividerColor: Colors.transparent),
+              data: Theme.of(context)
+                  .copyWith(dividerColor: Colors.transparent),
               child: ExpansionTile(
                 tilePadding: const EdgeInsets.symmetric(vertical: 12),
                 childrenPadding: const EdgeInsets.only(left: 0, bottom: 24),

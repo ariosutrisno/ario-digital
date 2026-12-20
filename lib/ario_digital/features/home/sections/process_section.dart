@@ -1,4 +1,5 @@
-import 'package:flutter/material.dart';
+import 'package:material_ui/material_ui.dart';
+
 import '../../../core/site_theme.dart';
 import '../../../core/site_widgets.dart';
 
@@ -22,8 +23,7 @@ class ProcessSection extends StatelessWidget {
         const SectionHeading(
           kicker: 'PROSES PENGEMBANGAN',
           title: 'Alur yang jelas, dari ide sampai rilis.',
-          description:
-              'Kamu tahu apa yang sedang dikerjakan dan apa langkah berikutnya di setiap tahap.',
+          description: 'Kamu tahu apa yang sedang dikerjakan dan apa langkah berikutnya di setiap tahap.',
         ),
         const SizedBox(height: 38),
         LayoutBuilder(
